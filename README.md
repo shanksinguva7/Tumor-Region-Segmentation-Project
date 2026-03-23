@@ -1,4 +1,4 @@
-# Project 2: Tumor Region Segmentation (Classical CV)
+# Tumor Region Segmentation (Classical CV)
 
 This project segments a bright lesion/mass from a **single MRI/CT slice** using:
 1. Otsu thresholding
@@ -51,6 +51,8 @@ segmentation_pipeline_matlab("sample_slice.dcm")
   - Largest region area (pixels)
   - Mean intensity
   - Bounding box
+   # Sample Results
+<img width="1850" height="644" alt="Screenshot 2026-03-22 071806" src="https://github.com/user-attachments/assets/2aa07a25-d5ba-4917-897d-c3dda0586889" />
 
 ## If segmentation is not ideal
 - If too much noise: increase `--min-size` or `--open-radius`
